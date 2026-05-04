@@ -1,3 +1,4 @@
+-- Mã đề 001
 -- Phần 1: Tạo CSDL và các bảng
 drop database if exists Baikiemtrasaunghile;
 create database if not exists Baikiemtrasaunghile;
